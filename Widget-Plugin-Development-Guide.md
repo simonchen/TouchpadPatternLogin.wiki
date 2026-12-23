@@ -11,7 +11,7 @@
 
 * **Plugin Directory**: `%ProgramData%\TouchpadPatternLogin\plugins\*.dll`
 * **Data Directory**: `%ProgramData%\TouchpadPatternLogin\widgets\` (via `PatternHostAPI::dataDir`)
-* **Reference Sample**: See [`extension_CalWidget/`](https://github.com/simonchen/TouchpadPatternLogin/blob/main/extension_CalWidget/) (`CalendarWidget.dll`) for a complete monthly calendar and native multiline TODO editor.
+* **Reference Sample**: See [`extension_CalWidget/`](https://github.com/simonchen/TouchpadPatternLogin/blob/main/extension_CalWidget/) (`/plugins/CalendarWidget.dll`) for a complete monthly calendar and native multiline TODO editor.
 
 ### 2. Core SDK Contract (`PatternWidgetSDK.h`)
 
